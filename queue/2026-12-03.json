@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-03T06:30:31",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-02-cards-rice-skin-sensor",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-02-cards-rice-skin-sensor/card08.jpg"
+      ],
+      "caption": "당김, 굽힘, 열을 따로 읽는 인공 피부가 나왔습니다.\n\n미국 Rice University와 성균관대학교 연구진이 얇은 실리콘 층을 부드럽고 늘어나는 소재에 넣은 센서를 만들었습니다.\n실리콘은 놓인 방향에 따라 변형에 다르게 반응합니다. 연구진은 감지 소자를 방향을 달리해 위아래 두 층으로 쌓았습니다.\n보통은 섞인 신호를 뒤에서 소프트웨어가 풀어야 하지만, 이 센서는 하드웨어 단계에서 신호를 나눕니다.\n\n손가락, 스펀지, 펜, 가열한 금속판 등 8가지를 시험했더니 세 채널 신호를 다 쓴 딥러닝 모델의 정확도가 95%를 넘었습니다. 섞인 신호 하나만 쓴 모델은 약 72%였습니다.\n가열한 판과 안 한 판은 100번 중 98번 구별했고, 하중을 5만 번 반복한 뒤에도 작동했습니다.\n\n※ 모든 수치는 연구진 자체 실험입니다. 학술지 심사는 거쳤지만 독립 재현은 없고, 실제 로봇에 붙인 시연도 없습니다.\n\n출처: Rice University 뉴스 \"Rice researchers develop artificial skin that can distinguish movement and temperature\" (2026년 11월 30일)\n논문: Science Advances (DOI 10.1126/sciadv.aek1093)\n사진·영상: Rice University(Rice Advanced Materials Institute) 공식 유튜브\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n로봇 손이나 의수에 붙인다면 제일 먼저 알고 싶은 감각은 뭔가요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #인공피부 #ElectronicSkin #카드뉴스",
+      "threads_text": "Rice University와 성균관대 연구진이 당김, 굽힘, 열을 따로 읽는 인공 피부를 만들었대요.\n\n보통은 섞인 신호를 뒤에서 소프트웨어가 푸는데, 이건 센서 단계에서 나눠요. 얇은 실리콘 소자를 방향을 달리해 두 층으로 쌓았고요.\n\n손가락, 펜, 가열한 금속판 등 8가지를 시험했더니 딥러닝 모델 정확도가 95%를 넘었대요. 섞인 신호 하나만 쓰면 약 72%였고요. 가열한 판과 안 한 판은 100번 중 98번 맞혔다고 해요.\n\n다만 전부 연구진 자체 실험이고 실제 로봇에 붙인 시연은 아직 없어요.\n\n사진: Rice University(Rice Advanced Materials Institute) 공식 유튜브 / 출처: Rice University 뉴스 (11.30), Science Advances"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-05T09:09:10",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-05-cards-flexion-fuse",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-05-cards-flexion-fuse/card09.jpg"
+      ],
+      "caption": "로봇에게 새 기술 하나 가르치는 데 두어 달 걸리던 일이 며칠로 줄었다고 합니다.\n\n스위스 취리히의 로봇 AI 기업 Flexion이 밝혔습니다. 올해 초에는 두어 달이었고 지금은 며칠이라는 설명입니다.\n비결은 시뮬레이션입니다. 사람이 하나씩 시범을 보이는 대신 가상 로봇 수십만 대가 시행착오로 배우는 강화학습으로 연습합니다.\n상자 하나 집는 조건 10만 가지를 사람이 1분씩 시범 보이면 약 1,700시간이 든다는 계산도 내놨습니다.\n\n실물 평가에서는 기술 8개를 각각 100번씩, 총 800회 시험해 98%가 성공했다고 합니다. 8개 모두 시뮬레이션에서 학습한 기술입니다.\n\n※ 모든 수치는 Flexion 자체 발표이고 외부 검증은 없습니다.\n\n출처: Flexion 연구 포스트 \"FUSE: A New Post-Training Paradigm for Robot Learning\" (2026년 12월 3일)\n사진·영상: Flexion 공식 유튜브\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n로봇이 며칠 만에 새 기술을 익힌다면 제일 먼저 맡기고 싶은 일은 뭔가요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #로봇학습 #Flexion #카드뉴스",
+      "threads_text": "스위스 로봇 AI 기업 Flexion이 로봇 새 기술 익히는 데 올해 초엔 두어 달 걸렸는데 지금은 며칠이면 된대요.\n\n시뮬레이션 속에서 가상 로봇 수십만 대가 시행착오로 연습하고, 그 결과를 실물 로봇에 옮기는 방식이에요. 하루에 약 300 로봇-년어치를 연습한다고 해요.\n\n실물 평가에서는 기술 8개를 100번씩 시험해 800회 중 98%가 성공했대요. 다만 전부 Flexion 자체 발표이고 외부 검증은 아직 없어요.\n\n사진: Flexion 공식 유튜브 / 출처: Flexion 연구 포스트 (12.3)"
+    },
+    "evening": {
+      "folder": "2026-12-05-disney-stylewarp-gaits",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-05-disney-stylewarp-gaits/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-05-disney-stylewarp-gaits/cover.png",
+      "caption": "디즈니 연구진의 올라프 로봇이 걷습니다. 애니메이터가 만든 걸음 몇 개로 배웠습니다.\n영상: Disney Research\n\nDisney Research가 StyleWarp 논문을 공개했습니다. 캐릭터 로봇의 걸음 스타일은 보통 애니메이터가 정합니다. 그런데 캐릭터마다 만들 수 있는 걸음 주기는 몇 개뿐이고, 주기와 박자와 발 닿는 시점도 서로 다릅니다.\n\nStyleWarp는 이 몇 개의 걸음을 정렬해 앞으로·옆으로·회전 속도 명령에 맞는 걸음을 만듭니다. 강화학습 정책이 시뮬레이션에서 그 걸음을 따라 배웁니다. 예술적 스타일은 유지됩니다.\n\n연구진은 기존 방식과 비교했습니다. 클립 섞기는 클립이 어긋나면 품질이 떨어지고, 적대적 모방학습은 처음 보는 속도 명령에서 스타일이 무너집니다. 시뮬레이션 실험에서 StyleWarp는 두 방식보다 더 그럴듯한 걸음과 더 정확한 속도 추종을 보였습니다.\n\n생김새가 다른 로봇 3종(올라프 로봇, 두 다리 캐릭터 로봇 BDX, 네발 로봇)은 실물로 시연했습니다. 시뮬레이션 휴머노이드는 공개 걸음 데이터셋 100STYLE의 걸음 주기 몇 개만으로 속도 조절 보행을 만들었고, 영상에는 Chicken·Dinosaur·Aeroplane 걸음 스타일이 나옵니다.\n\n※ 휴머노이드는 실물이 아니라 시뮬레이션입니다. 비교 결과는 시뮬레이션 실험이며 연구진 발표입니다. 연구 결과이고 제품이 아닙니다.\n\n출처\n- Disney Research 논문 \"StyleWarp\" (arXiv 2612.06111, 2026.12.3)\n- 공식 유튜브 영상 DisneyResearchHub (2026.12.4)\nhttps://www.youtube.com/watch?v=uaZEAB33_9Q\n영상: Disney Research\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n여러분은 어떤 캐릭터가 어떤 걸음으로 걷는 모습을 보고 싶습니까? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#StyleWarp #DisneyResearch #캐릭터로봇 #Robotics",
+      "threads_text": "디즈니 연구진의 올라프 로봇이 걷는 영상입니다. 애니메이터가 만든 걸음은 캐릭터마다 몇 개뿐인데, StyleWarp는 그 걸음을 정렬해서 명령한 속도에 맞춰 스타일을 지키며 걷게 합니다.\n\n눈사람 올라프 로봇, 두 다리 캐릭터 로봇 BDX, 네발 로봇까지 생김새가 다른 3종을 실물로 시연했습니다. 시뮬레이션 휴머노이드는 닭·공룡·비행기 걸음도 걸었습니다. 이쪽은 실물이 아니라 시뮬레이션입니다.\n\n출처: Disney Research 논문 (arXiv 2612.06111)\n\n#StyleWarp"
+    }
+  }
+}
