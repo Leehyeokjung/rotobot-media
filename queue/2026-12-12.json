@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-12T06:51:08",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-12-cards-mit-meridian-no-gps",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-12-cards-mit-meridian-no-gps/card09.jpg"
+      ],
+      "caption": "GPS 없이도 로버가 항공 사진과 맞춰 자기 위치를 찾았다고 합니다.\n\nMIT 연구진이 Meridian이라는 알고리즘을 만들었습니다. 로봇이 땅에서 본 특징을 항공 사진과 맞춰 위치를 찾습니다.\n\n항공 사진과 로봇 카메라 영상을 모두 선과 점으로 바꾸고, 로봇이 움직인 경로와 맞는 무늬를 찾는 방식입니다. 장소마다 따로 학습시킬 필요가 없다는 게 연구진 설명입니다.\n\n바퀴 4개짜리 로버로 공원, 야생 캠프장, 보스턴 근처 숲에서 시험했고, 연구진은 모든 환경에서 실제 위치와 약 2m 이내였다고 밝혔습니다.\n\n※ 모든 수치는 연구진 발표이고 독립 재현은 아직 확인되지 않았습니다. 보도자료의 \"약 2m\"(각 환경)와 논문 초록의 \"20km 경로 평균 오차 2.5m\"는 서로 다른 수치입니다. 달·화성 탐사에 쓸 수 있다는 것은 연구진의 구상이고 실험 결과가 아닙니다.\n\n출처: MIT News 「No GPS? No problem.」 (2026년 12월 10일)\nhttps://news.mit.edu/2026/no-gps-no-problem-1210\n논문: IEEE Robotics and Automation Letters (IEEE RA-L)\n영상: MIT 항공우주제어연구실(ACL) 유튜브\nhttps://www.youtube.com/watch?v=fHjxCZ3rgqE\n사진: Jennifer Chu, MIT (MIT News, CC BY-NC-ND 3.0) / 영상: MIT 항공우주제어연구실(ACL) 유튜브\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\nGPS 없는 곳에서 로봇이 길을 찾는다면 가장 먼저 어디에 쓰이면 좋을까요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #자율주행 #MIT #Robotics",
+      "threads_text": "MIT 연구진이 GPS 없이 로버가 자기 위치를 찾는 알고리즘 Meridian을 만들었대요.\n\n땅에서 본 모습을 항공 사진과 맞추는 방식이래요. 둘 다 선과 점으로 바꾸고, 로봇이 움직인 경로와 맞는 무늬를 찾는대요. 장소마다 따로 학습시킬 필요도 없대요.\n\n공원, 야생 캠프장, 보스턴 근처 숲에서 시험했고 연구진은 실제 위치와 약 2m 이내였다고 밝혔대요. 위성 사진과 계절이 달라도 됐대요.\n\n달이나 화성 탐사에 쓰자는 건 아직 구상이래요. 수치는 연구진 발표라 독립 재현은 아직 확인되지 않았어요.\n\n사진: Jennifer Chu, MIT / 영상: MIT ACL 유튜브 / 출처: MIT News (12.10)"
+    },
+    "morning": {
+      "folder": "2026-12-12-gene01-batch-run",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-12-gene01-batch-run/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-12-gene01-batch-run/cover.png",
+      "caption": "이탈리아 휴머노이드 GENE.01이 잔디밭을 달립니다. 회사는 양산에 들어갔다고 밝혔습니다.\n영상: Generative Bionics 공식 유튜브\n\n이탈리아 제노바의 Generative Bionics가 12월 11일 GENE.01의 새 영상을 올렸습니다. 실험실을 3D로 스캔하고, 경로를 계획하고, 실내를 걷다가 야외 공원에서 달리는 순서입니다. 마지막에는 로봇 세 대가 함께 달립니다.\n\n회사는 GENE.01이 7월에는 걷는 단계였다고 설명했습니다. 몇 달 만에 달리게 된 이유는 시뮬레이션에서 먼저 훈련했기 때문이라고 합니다.\n\n로봇은 먼저 주변의 디지털 복제본을 만들고, 스스로 경로를 계획해 사람이 쓰는 공간을 걷습니다. 회사는 야외 달리기가 실험실 밖에서도 학습 결과가 통한다는 것을 보여 준다고 말했습니다.\n\n회사는 GENE.01을 로봇 본체에 스마트폰 앱처럼 기능을 얹는 제품으로 소개했습니다. 양산 대수와 고객, 가격, 달리기 속도는 밝히지 않았습니다.\n\nGenerative Bionics는 산업용 휴머노이드 개발사입니다. 7월 보도자료에서는 조선사 Fincantieri와 용접 휴머노이드를 개발 중이라고 밝혔습니다. 이번 영상에는 용접 장면이 없습니다.\n\n출처\n- 공식 영상 https://www.youtube.com/watch?v=PCnUUzM1OaU\n- 보도자료(2026.07.20) https://en.prnasia.com/releases/apac/generative-bionics-introduces-gene-01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-541258.shtml\n영상: Generative Bionics 공식 유튜브\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n걷던 로봇이 몇 달 만에 달린다면 다음에는 무엇을 할 것 같습니까? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#GENE01 #GenerativeBionics #휴머노이드 #Robotics",
+      "threads_text": "이탈리아 Generative Bionics가 휴머노이드 GENE.01의 새 영상을 올렸어요.\n\n실험실을 스캔하고 경로를 짜 실내를 걷다가 공원 잔디밭에서 달립니다. 마지막엔 세 대가 같이 달려요.\n\n회사 설명으로는 7월에는 걷는 단계였고, 시뮬레이션에서 먼저 연습해서 몇 달 만에 달리게 됐다고 합니다. 양산에 들어갔다고 밝혔지만 규모는 말하지 않았어요.\n\n걷다가 달리기까지 몇 달이면 다음은 뭘까요?\n\n#휴머노이드"
+    },
+    "evening": {
+      "folder": "2026-12-12-wandercraft-calvin-2h-run",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-12-wandercraft-calvin-2h-run/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-12-wandercraft-calvin-2h-run/cover.png",
+      "caption": "2시간 동안 2000kg을 옮겼다는 휴머노이드, 이 숫자는 한 번에 든 무게가 아닙니다.\n영상: Wandercraft 공식 유튜브\n\n프랑스 파리의 Wandercraft가 12월 10일 산업용 휴머노이드 Calvin의 영상을 올렸습니다. 1분 58초짜리 타임랩스입니다. 빈 홀에서 Calvin이 카트의 상자를 들어 롤러 컨베이어 위에 올려놓고, 화면 시계는 00:00:00에서 02:00:00까지 흐릅니다.\n\n회사는 두 시간 동안 2000kg을 처리했고 성공률은 100%, 놓는 오차는 1cm 미만이라고 밝혔습니다. 두 시간 뒤에도 첫 1분만큼 정확했다는 설명입니다.\n\n여기서 2000kg은 한 번에 든 무게가 아닙니다. 두 시간 동안 옮긴 상자 무게를 모두 더한 값입니다.\n\n상자 하나 무게와 옮긴 상자 수, 원격조종 여부는 밝히지 않았습니다. 모든 수치는 회사 발표이고 독립 검증은 없습니다. 촬영 장소도 생산 라인이 아닌 빈 홀입니다.\n\n출처\n- 공식 영상 https://www.youtube.com/watch?v=84A5HnABJZM\n- Humanoids Daily https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg\n영상: Wandercraft 공식 유튜브\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n두 시간 연속 작업, 어떤 일에 먼저 쓰이면 좋겠습니까? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#Wandercraft #Calvin #휴머노이드 #Robotics",
+      "threads_text": "프랑스 Wandercraft가 휴머노이드 Calvin이 두 시간 동안 2000kg을 옮겼다는 영상을 올렸어요.\n\n그런데 2000kg은 한 번에 든 무게가 아니라 두 시간 동안 옮긴 상자 무게를 다 더한 값입니다. 회사는 성공률 100%, 놓는 오차 1cm 미만이라고 밝혔어요.\n\n다만 상자 하나 무게와 원격조종 여부는 공개하지 않았고, 수치는 모두 회사 발표입니다. 촬영도 생산 라인이 아닌 빈 홀에서 했어요.\n\n두 시간 내내 같은 정확도라는 게 사실이라면 어디에 먼저 쓰일까요?\n\n#휴머노이드"
+    }
+  }
+}
