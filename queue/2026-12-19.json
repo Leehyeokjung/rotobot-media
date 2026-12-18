@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-19T06:57:26",
+  "slots": {
+    "morning": {
+      "folder": "2026-12-19-amazon-far1-scan-anything",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-19-amazon-far1-scan-anything/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-19-amazon-far1-scan-anything/cover.png",
+      "caption": "아마존 로봇이 4시간 가까이 처음 보는 상품을 1000개 넘게 처리했습니다.\n\nAmazon FAR(프런티어 AI·로보틱스)가 12월 16일 로봇 조작 정책 FAR-1 Manipulation을 공개했습니다. 600억 파라미터 모델 FAR-1 위에 만들었습니다.\n\n시험 과제는 물류 작업을 본뜬 Scan Anything입니다. 통에서 물건을 집어 바코드를 찾아 스캐너에 대고 다른 통에 놓습니다. 바코드가 없거나 스캔이 어려운 물건은 스스로 예외 통에 둡니다.\n작업대 네 곳에서 같은 정책을 4시간 가까이 돌려 처음 보는 상품 1000개 넘게 처리했습니다. 한 번에 촬영했고 사람은 통 보충과 고장 난 하드웨어 수리 정도만 거들었습니다.\n\n그런데 시험 바코드 1089개 중 학습에 나온 것은 14개(1.29%)뿐이었습니다.\n단순 지도학습만 쓴 판은 처음 보는 물건에서 바코드를 시야 밖으로 계속 돌려 시간 초과로 실패했습니다. 그래서 스캔 전에 바코드가 보이는지 확인하고 보일 때까지 물건을 다시 돌리는 추론을 넣었습니다.\n\n자체 개발 연구 플랫폼 FAR-Draco는 같은 작업을 평균 7초에 한 사이클로 끝냅니다. 시간당 514개를 처리하는 속도입니다. 성공 스캔 수가 아니라 사이클 처리량입니다.\n아마존은 2027년 조작 동작 데이터를 100만 시간으로 늘리는 중이라고 밝혔습니다.\n\n※ 실제 물류센터 배치가 아니라 연구용 작업대 시험입니다. 수치는 회사 발표입니다.\n\n출처\n- Amazon FAR 공식 블로그 \"FAR-1 Manipulation: Toward Scalable and Deployable Physical AI\" (2026-12-16) https://far.amazon/blog/far-1-manipulation/\n영상: Amazon FAR(아마존 프런티어 AI·로보틱스)\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n물류 로봇이 가장 먼저 익혀야 할 일은 무엇이라고 생각합니까? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#Amazon #AmazonFAR #물류로봇 #Robotics",
+      "threads_text": "아마존 로봇 연구 조직 Amazon FAR가 로봇 조작 정책 FAR-1 Manipulation을 공개했습니다.\n\n작업대 네 곳에서 같은 정책을 4시간 가까이 돌려 처음 보는 상품 1000개 넘게 처리했습니다. 그런데 시험 바코드 1089개 중 학습에 나온 것은 14개뿐이었습니다.\n\n단순 학습만으론 바코드를 시야 밖으로 돌려 실패해서 바코드가 보이는지 확인하는 추론을 넣었습니다. 자체 플랫폼 FAR-Draco는 평균 7초에 한 사이클, 시간당 514개를 처리하는 속도입니다.\n\n실제 물류센터가 아니라 연구용 작업대 시험입니다.\n\n출처: Amazon FAR 공식 블로그\nhttps://far.amazon/blog/far-1-manipulation/\n\n#Amazon"
+    },
+    "cards": {
+      "folder": "2026-12-19-cards-northwestern-printed-muscle",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-19-cards-northwestern-printed-muscle/card09.jpg"
+      ],
+      "caption": "유리 국수를 닮은 투명한 가닥이 로봇 근육입니다.\n\n노스웨스턴대 연구진이 액체가 든 섬유 모양 인공 근육을 노즐 하나로 뽑아냈습니다.\n늘어나는 실리콘 껍질 안에 전기가 통하는 이온성 액체를 채웠고, 노즐에서 나오자마자 자외선으로 굳힙니다.\n\n전압을 걸면 섬유 모양이 바뀌고, 움직일 때 바뀌는 액체 전극의 저항으로 움직임도 잴 수 있습니다.\n바닷물과 세포 배양액에서 시험했고, 지느러미 모양으로 인쇄한 섬유는 물속에서 물결쳤습니다.\n\n※ 힘·변형률·전압·수명 수치는 보도자료에 없습니다. 생의학·수중 관찰 같은 응용은 연구진이 말한 가능성입니다.\n\n출처: 노스웨스턴대 보도자료 \"Rapid manufacturing method propels robot muscles forward\" (2026.12.17)\nhttps://news.northwestern.edu/stories/2026/12/simplified-manufacturing-method-propels-artificial-muscles-forward\n논문: Device (2026.12.15)\n\n사진·영상: Emmy Markgraf/Northwestern University, 노스웨스턴대 공식 유튜브\nhttps://www.youtube.com/watch?v=2NFzSf8Umns\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n투명한 근육이 물속에 있다면 어디에 쓰면 좋을까요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #인공근육 #softrobotics #카드뉴스",
+      "threads_text": "유리 국수처럼 생긴 투명한 가닥이 로봇 근육이래요.\n\n노스웨스턴대가 실리콘 껍질 안에 이온성 액체를 채운 섬유를 노즐 하나로 한 번에 뽑았어요. 나오자마자 자외선으로 굳혀서 액체를 가두고요.\n\n전압을 걸면 모양이 바뀌고, 움직일 때 액체 전극의 저항이 변해서 움직임도 잴 수 있대요. 바닷물에서 시험했더니 지느러미 모양 섬유가 물결쳤다고 해요.\n\n다만 힘이나 수명 수치는 보도자료에 없고, 수중·생의학 응용은 연구진이 말한 가능성이에요.\n\n물속에서 거의 안 보이는 근육, 어디에 쓰면 좋을까요?\n\n출처·사진: 노스웨스턴대 보도자료·공식 유튜브 (12.17)"
+    }
+  }
+}

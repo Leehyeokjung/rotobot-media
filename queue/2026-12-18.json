@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-18T09:23:56",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-18-cards-pi1-7min-robot",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-18-cards-pi1-7min-robot/card09.jpg"
+      ],
+      "caption": "로봇이 레시피대로 채소를 손질해 오븐에 넣었습니다. 미국 로봇 AI 스타트업 Physical Intelligence가 모델 π₁(파이 원)을 공개했습니다.\n\n회사는 π₁이 지시 하나를 받으면 할 일을 따져 보고 정밀하게 움직이며, 도중의 실수도 바로잡는다고 설명합니다.\n처음 보는 부엌에서 장바구니 물건을 정해 둔 자리에 넣었고, 새 레시피에 따라 애호박·가지를 썰고 버섯과 함께 양념해 오븐에 넣었습니다.\n회사는 사람이 로봇을 조종해서 하면 이 요리에 약 20분 걸린다고 말합니다.\n\n작업 길이도 쟀습니다. 이전 모델은 7초, 8초, 39초였고 π₁은 6분 53초입니다. 회사는 이전 모델보다 10배 넘게 긴 작업이라고 밝혔습니다.\n전선 꾸러미 조립에서는 재기, 자르기, 피복 벗기기, 납땜을 이어서 합니다. 와셔를 너무 많이 꺼내면 하나를 다시 넣고, 에스프레소 다이얼을 너무 돌리면 되돌립니다.\n\n※ 작업 길이 수치는 회사가 정한 기준으로 직접 잰 값이고, 독립 검증은 없습니다. 회사는 영상 속 시연을 π₁을 각 작업에 맞춰 적용한 사례라고 설명합니다.\n\n출처: Physical Intelligence 공식 영상 \"π₁: Expanding the Horizon of Physical Autonomy\" (2026.12.17) https://www.youtube.com/watch?v=4-RioE5w_tM\n사진: Physical Intelligence 공식 유튜브 영상\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n로봇이 혼자 끝내길 바라는 집안일은 무엇인가요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #로봇AI #robotics #카드뉴스",
+      "threads_text": "Physical Intelligence가 로봇 AI 모델 π₁(파이 원)을 공개했어요. 회사는 지시 하나로 작업 전체를 끝내는 모델이라고 설명해요.\n\n처음 보는 부엌에서 장바구니 물건을 정해 둔 자리에 넣고, 새 레시피대로 채소를 손질해 오븐에 넣었어요. 사람이 조종하면 약 20분 걸리는 요리래요.\n\n회사가 잰 작업 길이는 이전 모델 39초에서 π₁ 6분 53초로 늘었어요. 다만 회사 기준 측정이고 독립 검증은 없어요.\n\n출처·사진: Physical Intelligence 공식 영상"
+    }
+  }
+}
