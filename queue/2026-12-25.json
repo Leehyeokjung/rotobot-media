@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-25",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-25T06:44:25",
+  "slots": {
+    "morning": {
+      "folder": "2026-12-25-axibo-five-humanoids",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-25-axibo-five-humanoids/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-25-axibo-five-humanoids/cover.png",
+      "caption": "휴머노이드 뒤의 화려한 세트는 AI가 바꾼 화면입니다. 회사는 로봇만큼은 실제 시제품이라고 밝혔습니다.\n\n캐나다 워털루의 로봇 회사 AXIBO(악시보)가 휴머노이드 5종을 한꺼번에 공개했습니다. 회사에 따르면 18개월 전 하나를 만들기 시작해 다섯을 만들었습니다. 매번 처음부터 만들지 않고 관절, 전자장치, 소프트웨어, 제조를 공유합니다.\n\n영상 끝에는 네 장면을 골라 AI로 바꾼 화면과 원본 촬영분을 나란히 보여 줍니다. 같은 로봇이 같은 동작을 하지만 원본의 배경은 평범한 작업장입니다.\n\n첫 제품은 키 140cm의 연구용 휴머노이드 Junior입니다. 2027년 1월 주문을 받고 첫 출하를 할 계획입니다. 나머지 4종의 일정은 2027년 1분기부터 2028년까지로 잡혀 있습니다.\n\n가격은 공개하지 않았습니다. 영상 속 로봇이 스스로 움직였는지 사람이 원격으로 조종했는지도 밝히지 않았습니다.\n\n※ 이 영상의 배경과 조명은 제작사가 생성형 AI로 바꾼 것이고, 로봇은 실제 시제품이라고 회사가 밝혔습니다.\n\n출처\n- AXIBO 공식 영상 (2026-12-22) https://youtu.be/DOM6-ACNluw\n- AXIBO 홈페이지 https://www.axibo.com/\n- Humanoids Daily (2026-12-23) https://www.humanoidsdaily.com/news/axibo-five-humanoids-one-platform-junior-january-2027\n영상: AXIBO\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n로봇 홍보 영상에 AI 배경을 쓰는 것, 어떻게 보시나요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#AXIBO #휴머노이드 #로봇 #Robotics",
+      "threads_text": "캐나다 로봇 회사 악시보가 휴머노이드 5종을 한꺼번에 공개했어요.\n\n그런데 영상 속 배경과 조명은 생성형 AI로 바꾼 거예요. 로봇은 실제 시제품이라고 회사가 밝혔고 원본 촬영분도 같이 보여 줬어요. 원본은 평범한 작업장이에요.\n\n첫 제품 Junior는 키 140cm이고 2027년 1월 첫 출하 계획이에요. 가격과 영상 속 로봇의 조종 방식은 아직 밝히지 않았어요.\n\n홍보 영상의 AI 배경, 여러분은 괜찮으세요?\n\n#휴머노이드"
+    },
+    "cards": {
+      "folder": "2026-12-25-cards-humanoid-wheels",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-25-cards-humanoid-wheels/card09.jpg"
+      ],
+      "caption": "상체는 사람 모양인데 아래는 바퀴인 휴머노이드가 있습니다.\n\n20년 동안 다리를 고민한 Walden Robotics CEO 러스 테드레이크도 바퀴를 골랐습니다.\n\n이유는 현실적입니다. 다리는 서 있기만 해도 힘을 쓰지만 바퀴는 멈춰 있으면 전력을 쓰지 않습니다. 두 발 로봇은 넘어질 수 있어 공장에서 대개 안전 울타리 안에서 일합니다.\n\n계단과 사다리, 험한 지형에서는 여전히 다리가 낫습니다. Agility의 Digit 5는 사람이 다가오면 앉아서 모터를 끄는 방식을 내놨습니다.\n\n※ 테드레이크와 Apptronik CTO의 발언은 바퀴형 로봇을 내놓은 회사 쪽 말입니다. Digit 5가 앉는 장면은 실제 촬영이 아니라 회사가 만든 컴퓨터 그래픽이며, 시제품이라 사양은 바뀔 수 있습니다.\n\n출처: IEEE Spectrum (2026년 12월 24일)\nhttps://spectrum.ieee.org/wheeled-humanoid-robot\n배터리·Digit 5 설명: IEEE Spectrum (2026년 8월 3일, 9월 15일)\nhttps://spectrum.ieee.org/humanoid-robots-walden-robotics-toyota\nhttps://spectrum.ieee.org/humanoid-robot-safety\n사진·영상: Walden Robotics, AGIBOT, Apptronik, Agility 제공·공식 자료\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n내 일터에 휴머노이드가 온다면 다리와 바퀴 중 어느 쪽이 낫겠어요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #휴머노이드 #Robotics #카드뉴스",
+      "threads_text": "휴머노이드인데 다리가 없는 로봇이 있어요. 아래가 바퀴예요.\n\nWalden CEO 러스 테드레이크는 20년 동안 다리를 고민한 사람인데요. 그런데도 바퀴 쪽이 승산 있다고 해요.\n\n바퀴는 멈춰 있으면 전력을 안 쓰고, 공장에 바퀴 로봇용 안전 기준도 이미 있대요. 두 발 로봇은 넘어질 수 있어서 대개 울타리 안에서 일하고요.\n\n물론 계단이나 사다리는 다리가 낫죠. 바퀴 파는 회사의 말이라는 점도 감안해야 하고요.\n\n여러분이라면 다리랑 바퀴 중 어느 쪽이에요?\n\n출처: IEEE Spectrum (12.24) / 사진·영상: Walden Robotics, AGIBOT, Apptronik, Agility"
+    },
+    "evening": {
+      "folder": "2026-12-25-knr-super-humanoid",
+      "video_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-25-knr-super-humanoid/reel.mp4",
+      "cover_url": "https://leehyeokjung.github.io/rotobot-media/2026-12-25-knr-super-humanoid/cover.png",
+      "caption": "180kg 바벨을 든 로봇 손의 주인이 공개됐습니다.\n\n국내 유압 로봇 회사 케이엔알시스템이 12월 23일 산업용 이족보행 로봇 '슈퍼휴머노이드'의 전신 실물을 처음 공개했습니다. 키 290cm에 무게 2톤입니다.\n\n🪑 사람이 타는 로봇\n회사 배포 사진을 보면 가슴 자리에 좌석과 발판이 있습니다. 원격 조종을 먼저 구현한 뒤 사람이 직접 타서 조종하는 방식으로 갑니다. 장기 목표는 AI 자율운용입니다.\n\n💪 얼마나 들까?\n회사는 한 팔 최대 300kg, 양팔 최대 600kg을 들도록 설계했다고 설명합니다. 다른 주요 휴머노이드는 20 ~ 50kg 수준이라는 것도 회사 설명입니다.\n\n🏗️ 어디에 쓸까?\n목표 현장은 건설, 조선, 제철, 원전 해체, 재난 현장입니다. 회사는 지난 11월 이족보행 시험에 성공했다고 밝혔습니다.\n\n※ 손 시연은 7월과 9월에 공개한 영상이고 전신은 회사가 배포한 사진입니다. 180kg 바벨은 전신이 완성되기 전인 7월에 로봇 손만 따로 시연한 장면입니다. 지금은 원격 조종을 구현하는 단계이며, 전신 로봇이 산업현장에서 무거운 물체를 나르는 성능은 아직 검증되지 않았습니다.\n\n출처\n- 케이엔알시스템 공식 유튜브 (2026-07-28) https://www.youtube.com/watch?v=rJl28JyaRyA\n- 케이엔알시스템 공식 유튜브 (2026-09-06) https://www.youtube.com/watch?v=q0Pt_yUc45A\n- 이데일리 (2026-12-23) https://www.edaily.co.kr/News/Read?newsId=03119286645681472&mediaCodeNo=257\n- 내일신문 (2026-12-23) https://www.naeil.com/news/read/613509\n- 데일리안 (2026-12-23) https://www.dailian.co.kr/news/view/1730977/\n영상·사진: 케이엔알시스템\n\n🔖 로봇 좋아하는 친구한테 보내주세요.\n2톤짜리 로봇, 직접 타 보시겠습니까? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#휴머노이드 #로봇 #KNRSystems #Robotics",
+      "threads_text": "180kg 바벨을 들던 로봇 손, 그 주인이 나왔습니다. 케이엔알시스템이 12월 23일 공개한 '슈퍼휴머노이드'인데 키 2.9m에 무게 2톤이에요.\n\n가슴에는 사람이 앉는 좌석이 있습니다. 원격 조종부터 하고 나중에 직접 타는 방식이라고 해요.\n\n회사 설명으로는 양팔 600kg을 들게 설계했습니다. 다만 바벨은 전신이 완성되기 전인 7월에 손만 따로 시연한 장면이고, 전신 로봇이 현장에서 무거운 짐을 나르는 성능은 아직 검증 전입니다.\n\n#휴머노이드"
+    }
+  }
+}

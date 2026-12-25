@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-23T10:29:02",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-23-cards-figure-the-loop",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-23-cards-figure-the-loop/card09.jpg"
+      ],
+      "caption": "휴머노이드 로봇 400대가 한곳에 모여 설거지를 하며 배웁니다.\n\n미국 Figure가 The Loop라는 연구 시설을 공개했습니다. Figure 03 로봇들이 집 주방처럼 꾸민 자리에서 설거지를 하고 식기세척기에 그릇을 넣습니다.\n5분마다 400대의 성공과 실패 경험을 한곳에 올립니다. 그 데이터로 모델을 미세 조정하고 갱신한 정책을 무선으로 모든 로봇에 다시 보냅니다.\n로봇을 그룹으로 나눠 서로 다른 학습 알고리즘을 동시에 시험할 수 있다고 합니다.\n\n※ \"이런 종류로는 가장 큰 연구 시설\"과 400가구·수백만 대 확장 가능성은 회사의 주장과 전망입니다. 성공률, 학습 곡선, 누적 시도 횟수, 사람 개입 빈도, 건물 위치, 가동 시작 시점, 처음 보는 주방에서의 결과는 공개되지 않았습니다.\n\n출처: Figure 공식 발표 (2026.12.22)\nhttps://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\nFigure 공식 유튜브 (2026.12.22)\nhttps://www.youtube.com/watch?v=LBAOxETOE70\nHumanoids Daily (2026.12.22, 미공개 항목 정리)\nhttps://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning\n\n영상: Figure 공식 유튜브\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n집에 온 로봇에게 가장 먼저 맡기고 싶은 집안일은 무엇인가요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #휴머노이드 #FigureAI #카드뉴스",
+      "threads_text": "로봇 400대가 한곳에 모여서 설거지를 배우고 있대요.\n\n미국 Figure가 공개한 The Loop라는 연구 시설이에요. 5분마다 400대의 성공과 실패 경험을 한데 모으고, 그걸로 모델을 조정해 다시 모든 로봇에 보내요.\n\n그룹을 나눠 학습 알고리즘을 비교하는 실험도 할 수 있대요. 다만 성공률이나 학습 곡선은 아직 공개되지 않았어요.\n\n여러분은 로봇에게 어떤 집안일을 먼저 맡기고 싶나요?\n\n출처: Figure 공식 발표 (12.22) · 영상: Figure 유튜브"
+    }
+  }
+}
