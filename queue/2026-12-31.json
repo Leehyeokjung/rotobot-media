@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "ig_user_id": "17841451555024083",
+  "generated_at": "2026-12-31T10:25:49",
+  "slots": {
+    "cards": {
+      "folder": "2026-12-31-cards-vesoma-ball-cup",
+      "media_type": "CAROUSEL",
+      "image_urls": [
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card01.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card02.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card03.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card04.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card05.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card06.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card07.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card08.jpg",
+        "https://leehyeokjung.github.io/rotobot-media/2026-12-31-cards-vesoma-ball-cup/card09.jpg"
+      ],
+      "caption": "사람 시범 없이 로봇이 컵 공받기를 익혔다고 합니다.\n\n로봇 AI 회사 Vesoma는 휴머노이드가 직접 해 보며 성공과 실패의 신호로 배우는 강화학습을 썼다고 밝혔습니다.\n\n실물 로봇에서 24시간이 안 되는 연습으로 100번 중 100번 받았다고 합니다.\n\n다만 모든 과제가 이렇게 풀리지는 않았습니다. 관절 57자유도를 한꺼번에 쓰는 과제는 미리 짜 둔 기본 제어기에서 출발해야 했고 학습은 가상 복제본에서 했습니다.\n\n※ 모두 회사가 직접 발표한 내용입니다. 논문이나 외부 검증은 찾지 못했고 회사도 방법이 아직 실험 단계라고 적었습니다.\n\n출처\nVesoma 공식 글 \"A glimpse into Vesoma's lab of self-learning humanoids\" (2026년 12월 30일)\nhttps://vesoma.com/news/a-glimpse-into-vesomas-lab-of-self-learning-humanoids\n영상: Vesoma 공식 홈페이지\n\n🔖 저장해 두고 로봇 좋아하는 친구한테 보내주세요.\n로봇이 혼자 연습한다면 다음엔 어떤 놀이를 시켜 보고 싶으세요? 댓글로 알려주세요.\n\n매일 로봇 소식을 올립니다. 팔로우하면 놓치지 않습니다.\n\n#로봇 #휴머노이드 #강화학습 #카드뉴스",
+      "threads_text": "사람이 시범을 안 보여 줬는데 로봇이 컵 공받기를 익혔대요.\n\nVesoma라는 로봇 AI 회사 얘기예요. 처음엔 아무렇게나 휘두르다가 16시간째 처음 성공했고요. 24시간이 안 되는 연습으로 100번 중 100번 받았대요.\n\n아직은 회사가 직접 발표한 내용이에요. 관절을 많이 쓰는 과제는 미리 짜 둔 기본 제어기에서 출발해야 했고요.\n\n로봇한테 다음엔 어떤 놀이를 시켜 보고 싶으세요?\n\n출처: Vesoma 공식 글 (2026.12.30)\nhttps://vesoma.com/news/a-glimpse-into-vesomas-lab-of-self-learning-humanoids\n영상: Vesoma"
+    }
+  }
+}
